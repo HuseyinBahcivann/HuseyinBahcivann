@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋, I'm Hüseyin
 
-<!--
-**HuseyinBahcivann/HuseyinBahcivann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electrical & Electronics Engineering Student  
+⚡ Interested in Embedded Systems & IoT  
+🚀 Working on my graduation project  
 
-Here are some ideas to get you started:
+## 🔧 Technologies
+- C / C++
+- Arduino / ESP32
+- MATLAB
+- Python (basic)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- Smart Energy Monitoring System (Graduation Project)
+- IoT-based Sensor Systems
+
+## 📫 Contact
+- LinkedIn: https://tr.linkedin.com/in/huseyinbahcivan
+- Email: huseyinbahcivan00@gmail.com
